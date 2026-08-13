@@ -1,6 +1,6 @@
 # Política de Privacidade - WiMetria
 
-Última atualização: 23 de junho de 2026
+Última atualização: 13 de agosto de 2026
 Versão do aplicativo: 1.0.0
 
 Esta Política de Privacidade explica como o aplicativo **WiMetria** trata dados e permissões necessários para analisar redes Wi-Fi, registrar medições de sinal, organizar ambientes da residência e gerar histórico local.
@@ -141,6 +141,7 @@ O aplicativo pode solicitar ou declarar as seguintes permissões Android:
 | `CHANGE_WIFI_STATE` | Permitir ações relacionadas ao estado do Wi-Fi quando suportadas pelo sistema, como atualização ou solicitação de nova leitura. O aplicativo não troca a rede do usuário sem ação dele. |
 | `ACCESS_NETWORK_STATE` | Verificar se há conexão de rede disponível e identificar o estado geral da conectividade. |
 | `ACCESS_FINE_LOCATION` | Necessária em várias versões do Android para obter informações completas de redes Wi-Fi próximas e da rede atual. O aplicativo não usa essa permissão para rastrear coordenadas GPS ou deslocamentos. |
+| `ACCESS_COARSE_LOCATION` | Declarada e solicitada em conjunto com a localização precisa porque, no Android 12 e versões posteriores, o sistema não exibe o pedido de permissão se ela vier sozinha. O aplicativo não utiliza a localização aproximada para nenhuma funcionalidade própria. |
 | `NEARBY_WIFI_DEVICES` | Necessária em versões recentes do Android para detectar e acessar informações de dispositivos ou redes Wi-Fi próximas, quando aplicável. |
 
 O usuário pode revogar permissões nas configurações do Android. A revogação pode limitar ou impedir funcionalidades como análise da rede atual, busca de redes próximas, canais e medições de sinal.
