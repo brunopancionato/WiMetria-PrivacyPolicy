@@ -1,13 +1,11 @@
 # Política de Privacidade - WiMetria
 
-Última atualização: 12 de agosto de 2026
+Última atualização: 23 de junho de 2026
 Versão do aplicativo: 1.0.0
 
 Esta Política de Privacidade explica como o aplicativo **WiMetria** trata dados e permissões necessários para analisar redes Wi-Fi, registrar medições de sinal, organizar ambientes da residência e gerar histórico local.
 
-O aplicativo foi desenvolvido para funcionar, nesta versão, com armazenamento local no próprio dispositivo. Ele não envia dados pessoais, dados de rede, histórico, planta da casa ou medições para servidores externos.
-
-Nesta versão, o aplicativo não oferece função de exportação ou compartilhamento de dados. As informações permanecem no dispositivo e só saem dele se o usuário utilizar recursos do próprio sistema Android, fora do aplicativo.
+O aplicativo foi desenvolvido para funcionar, nesta versão, com armazenamento local no próprio dispositivo. Ele não envia automaticamente dados pessoais, dados de rede, histórico, planta da casa ou medições para servidores externos.
 
 ## 1. Responsável pelo aplicativo
 
@@ -24,7 +22,7 @@ Em resumo:
 - Os dados são usados para analisar a qualidade da conexão Wi-Fi.
 - As medições e configurações ficam armazenadas localmente no dispositivo.
 - O aplicativo não possui anúncios, rastreadores ou telemetria automática nesta versão.
-- Nesta versão, o aplicativo não possui função de exportação nem de compartilhamento de dados.
+- O compartilhamento/exportação de dados ocorre somente quando o usuário aciona essa função.
 - Permissões de localização podem ser solicitadas porque o Android exige essas permissões para leitura e varredura de redes Wi-Fi, não para rastrear deslocamentos do usuário.
 
 ## 3. Dados tratados pelo aplicativo
@@ -81,7 +79,7 @@ Na funcionalidade de mapa de cobertura, o usuário pode cadastrar ambientes da c
 - Medições de sinal feitas em cada cômodo.
 - Indicadores visuais de qualidade de sinal sobre a planta.
 
-Esses dados são definidos pelo próprio usuário e ficam armazenados localmente. Ainda assim, recomenda-se evitar inserir nomes sensíveis nos ambientes cadastrados.
+Esses dados são definidos pelo próprio usuário e ficam armazenados localmente. Recomenda-se evitar inserir nomes sensíveis nos ambientes caso o usuário pretenda exportar ou compartilhar os dados.
 
 ### 3.5 Preferências do aplicativo
 
@@ -92,6 +90,12 @@ O aplicativo pode armazenar preferências locais, como:
 - Configurações de visualização e estado de uso do aplicativo.
 
 Essas preferências são usadas apenas para personalizar a experiência do usuário.
+
+### 3.6 Dados exportados
+
+Quando o usuário aciona a função de exportação, o aplicativo pode gerar um arquivo ou conteúdo simples contendo histórico, medições, informações da planta e dados técnicos relacionados ao Wi-Fi.
+
+O compartilhamento é iniciado pelo usuário por meio dos recursos do Android. Após escolher outro aplicativo, serviço ou destino para envio do arquivo, o tratamento desses dados passa a depender também da política de privacidade do serviço escolhido pelo usuário.
 
 ## 4. Dados que o aplicativo não coleta nesta versão
 
@@ -124,6 +128,7 @@ Os dados tratados pelo aplicativo são usados para:
 - Registrar histórico de medições.
 - Permitir análise por cômodo ou ambiente.
 - Montar uma planta simples de cobertura Wi-Fi.
+- Exportar dados quando solicitado pelo usuário.
 - Aplicar preferências de tema e idioma.
 
 ## 6. Permissões necessárias
@@ -158,11 +163,15 @@ Esses dados permanecem no dispositivo até que o usuário os apague, redefina a 
 
 ## 8. Compartilhamento de dados
 
-O WiMetria não compartilha dados com terceiros nesta versão.
+O WiMetria não compartilha automaticamente dados com terceiros nesta versão.
 
-Nesta versão, o aplicativo não oferece função de exportação, geração de arquivos ou envio de dados para outros aplicativos e serviços. Os dados permanecem no armazenamento interno do aplicativo.
+O compartilhamento pode ocorrer quando o usuário:
 
-Caso funções de exportação ou compartilhamento venham a ser disponibilizadas em versões futuras, esta política será atualizada antes da liberação do recurso.
+- Exporta histórico ou medições.
+- Compartilha um arquivo gerado pelo aplicativo.
+- Envia dados por outro aplicativo escolhido no Android, como e-mail, mensagens, armazenamento em nuvem ou outro serviço.
+
+Nesses casos, o usuário decide o destino do compartilhamento. O aplicativo escolhido para receber os dados poderá aplicar suas próprias regras de privacidade e segurança.
 
 ## 9. Retenção e exclusão
 
@@ -187,8 +196,9 @@ O aplicativo utiliza o armazenamento interno do Android, que fica protegido pelo
 Para maior segurança:
 
 - Mantenha o dispositivo protegido por senha, PIN, biometria ou outro mecanismo de bloqueio.
-- Lembre-se de que qualquer pessoa com acesso desbloqueado ao aparelho pode visualizar as medições e os ambientes cadastrados no aplicativo.
-- Evite inserir nomes sensíveis ao cadastrar ambientes na planta.
+- Evite exportar dados para serviços ou pessoas não confiáveis.
+- Lembre-se de que arquivos exportados deixam de estar sob controle exclusivo do aplicativo.
+- Revise nomes de redes, BSSID, cômodos e medições antes de compartilhar dados.
 
 ## 11. Direitos e controles do usuário
 
@@ -197,6 +207,7 @@ O usuário pode exercer controle sobre seus dados diretamente no aplicativo ou n
 Entre os controles disponíveis estão:
 
 - Visualizar medições e histórico.
+- Exportar dados.
 - Limpar histórico.
 - Redefinir planta.
 - Editar ou excluir ambientes.
@@ -213,9 +224,9 @@ O aplicativo não é direcionado especificamente a crianças. Ele não solicita 
 
 ## 13. Transferência internacional de dados
 
-Nesta versão, o WiMetria não realiza transferência de dados para servidores externos ou internacionais.
+Nesta versão, o WiMetria não realiza transferência automática de dados para servidores externos ou internacionais.
 
-Como o aplicativo não possui função de exportação nem envio automático de dados nesta versão, não há transferência internacional de dados decorrente do uso do WiMetria.
+Se o usuário exportar e compartilhar dados por aplicativos de terceiros, esses serviços podem armazenar ou transferir dados conforme suas próprias políticas.
 
 ## 14. Alterações nesta política
 
